@@ -1,11 +1,9 @@
 /* main.css - Unified Styles for Header and Banner */
 
 :root {
-    --theme-bg: #ecfdff;
-    /* The matching background color */
-    --accent-color: #ff3368;
-    /* Pink/Red accent */
-    --text-dark: #2c2c2c;
+    --theme-bg: #eef6ff;
+    --accent-color: #2563eb;
+    --text-dark: #1e293b;
 }
 
 /* --- Global / Reset Style --- */
@@ -13,7 +11,7 @@ body {
     margin: 0;
     padding: 0;
     font-family: 'Poppins', sans-serif;
-    background-color: #f8f9fa;
+    background-color: #f8fbff;
     color: var(--text-dark);
 }
 
@@ -64,7 +62,7 @@ body {
 }
 
 .banner-text p {
-    color: #666;
+    color: #64748b;
     max-width: 450px;
 }
 
@@ -106,7 +104,6 @@ body {
 /* --- Responsiveness --- */
 @media (max-width: 991px) {
 
-    /* Ensures the collapsed menu matches the background */
     .navbar-collapse {
         background-color: var(--theme-bg);
         padding: 20px;
@@ -168,7 +165,7 @@ body {
 
 /* --- Featured Products Styles --- */
 .featured-products {
-    background-color: #f8f9fa;
+    background-color: #f8fbff;
     padding: 80px 0;
 }
 
@@ -209,7 +206,7 @@ body {
     left: 0;
     right: 0;
     bottom: 0;
-    background-color: rgba(255, 51, 104, 0.8);
+    background-color: rgba(37, 99, 235, 0.8);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -240,7 +237,7 @@ body {
 
 /* --- Footer Styles --- */
 .footer {
-    background-color: #2c2c2c;
+    background-color: #0f172a;
     margin-top: 0;
     padding: 60px 0 30px;
 }
@@ -253,15 +250,15 @@ body {
 
 .footer p {
     line-height: 1.6;
-    color: #e0e0e0 !important;
+    color: #cbd5e1 !important;
 }
 
 .footer .text-muted {
-    color: #b0b0b0 !important;
+    color: #94a3b8 !important;
 }
 
 .footer a {
-    color: #ccc;
+    color: #cbd5e1;
     text-decoration: none;
     transition: color 0.3s ease;
 }
@@ -305,13 +302,13 @@ body {
 }
 
 .footer hr {
-    border-color: #444;
+    border-color: #334155;
     margin: 40px 0 30px;
 }
 
 .footer .copyright {
     font-size: 0.85rem;
-    color: #888;
+    color: #94a3b8;
 }
 
 /* Footer responsive adjustments */
